@@ -16320,7 +16320,7 @@
     }
 
     function startPlugin() {
-      if (Utils.isDebug3()) return;
+      // if (Utils.isDebug3()) return;
       logApp();
       initStorage();
       initLang();
